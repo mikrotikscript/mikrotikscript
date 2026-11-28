@@ -61,57 +61,43 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 MikroTik Generator</h3>
-      <p>Tools and generators for MikroTik RouterOS workflows.</p>
-      <a href="https://github.com/mikrotikscript/MikroTik-Generator">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View MikroTik Generator">
-      </a>
-      <a href="https://github.com/mikrotikscript/MikroTik-Generator">
-        <img src="https://img.shields.io/github/stars/mikrotikscript/MikroTik-Generator?style=flat-square&color=3FB950&label=Stars" alt="MikroTik Generator stars">
-      </a>
+      <p>A collection of browser-based generators for MikroTik RouterOS configuration and network administration tasks.</p>
+      <a href="https://github.com/mikrotikscript/MikroTik-Generator"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View MikroTik Generator"></a>
+      <a href="https://github.com/mikrotikscript/MikroTik-Generator"><img src="https://img.shields.io/github/stars/mikrotikscript/MikroTik-Generator?style=flat-square&color=3FB950&label=Stars" alt="MikroTik Generator stars"></a>
     </td>
     <td width="50%" valign="top">
       <h3>📡 PON</h3>
-      <p>PON-related utility project.</p>
-      <a href="https://github.com/mikrotikscript/PON">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View PON">
-      </a>
-      <a href="https://github.com/mikrotikscript/PON">
-        <img src="https://img.shields.io/github/stars/mikrotikscript/PON?style=flat-square&color=3FB950&label=Stars" alt="PON stars">
-      </a>
+      <p>FTTH/PON splitter planning calculator with FBT and PLC loss estimates and an optical topology overview.</p>
+      <a href="https://github.com/mikrotikscript/PON"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View PON"></a>
+      <a href="https://github.com/mikrotikscript/PON"><img src="https://img.shields.io/github/stars/mikrotikscript/PON?style=flat-square&color=3FB950&label=Stars" alt="PON stars"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛠️ Tools</h3>
-      <p>Collection of network and administration tools.</p>
-      <a href="https://github.com/mikrotikscript/tools">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Tools">
-      </a>
-      <a href="https://github.com/mikrotikscript/tools">
-        <img src="https://img.shields.io/github/stars/mikrotikscript/tools?style=flat-square&color=3FB950&label=Stars" alt="Tools stars">
-      </a>
+      <h3>🧰 MikroTik Tools</h3>
+      <p>A RouterOS tools and script database for network administration workflows.</p>
+      <a href="https://github.com/mikrotikscript/tools"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View MikroTik Tools"></a>
+      <a href="https://github.com/mikrotikscript/tools"><img src="https://img.shields.io/github/stars/mikrotikscript/tools?style=flat-square&color=3FB950&label=Stars" alt="MikroTik Tools stars"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 Port Scanner</h3>
-      <p>Port scanning utility.</p>
-      <a href="https://github.com/mikrotikscript/port-scanner">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Port Scanner">
-      </a>
-      <a href="https://github.com/mikrotikscript/port-scanner">
-        <img src="https://img.shields.io/github/stars/mikrotikscript/port-scanner?style=flat-square&color=3FB950&label=Stars" alt="Port Scanner stars">
-      </a>
+      <p>A lightweight Windows batch-based tester for common MikroTik RouterOS management and service ports.</p>
+      <a href="https://github.com/mikrotikscript/port-scanner"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Port Scanner"></a>
+      <a href="https://github.com/mikrotikscript/port-scanner"><img src="https://img.shields.io/github/stars/mikrotikscript/port-scanner?style=flat-square&color=3FB950&label=Stars" alt="Port Scanner stars"></a>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>💳 SalfaNet Radius</h3>
-      <p>ISP billing and RADIUS application project.</p>
-      <a href="https://github.com/mikrotikscript/salfanet-radius">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View SalfaNet Radius">
-      </a>
-      <a href="https://github.com/mikrotikscript/salfanet-radius">
-        <img src="https://img.shields.io/github/stars/mikrotikscript/salfanet-radius?style=flat-square&color=3FB950&label=Stars" alt="SalfaNet Radius stars">
-      </a>
+    <td width="50%" valign="top">
+      <h3>💳 Billing Payment</h3>
+      <p>A Next.js 15 starter kit featuring Clerk authentication, Supabase database integration, Tailwind CSS, shadcn/ui, and optional AI capabilities.</p>
+      <a href="https://github.com/mikrotikscript/billing-payment"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Billing Payment"></a>
+      <a href="https://github.com/mikrotikscript/billing-payment"><img src="https://img.shields.io/github/stars/mikrotikscript/billing-payment?style=flat-square&color=3FB950&label=Stars" alt="Billing Payment stars"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 Mukidi</h3>
+      <p>A public README and profile-presentation repository.</p>
+      <a href="https://github.com/mikrotikscript/mukidi"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Mukidi"></a>
+      <a href="https://github.com/mikrotikscript/mukidi"><img src="https://img.shields.io/github/stars/mikrotikscript/mukidi?style=flat-square&color=3FB950&label=Stars" alt="Mukidi stars"></a>
     </td>
   </tr>
 </table>
