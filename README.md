@@ -100,6 +100,14 @@
       <a href="https://github.com/mikrotikscript/mukidi"><img src="https://img.shields.io/github/stars/mikrotikscript/mukidi?style=flat-square&color=3FB950&label=Stars" alt="Mukidi stars"></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 Smart Login HOTSPOT & Google Account</h3>
+      <p>RIABUSANA Hotspot smart login initiative with Google account linking, Gmail-based password recovery, and MikroTik Hotspot synchronization. Implementation is in progress.</p>
+      <a href="https://github.com/mikrotikscript/smart-login-hotspot-google-account"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Login Hotspot Google Account"></a>
+      <a href="https://github.com/mikrotikscript/smart-login-hotspot-google-account/blob/main/docs/WORK-INSTRUCTION.md"><img src="https://img.shields.io/badge/WORK_INSTRUCTION-DOCUMENT-0969DA?style=flat-square&logo=markdown&logoColor=white" alt="Work Instruction"></a>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
